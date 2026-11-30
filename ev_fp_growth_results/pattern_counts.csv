@@ -1,0 +1,6 @@
+support_pct,minimum_count,singles,pairs,triples,itemsets,rules,exact_agreement
+2.0,998,19,28,8,55,26,True
+1.0,499,23,52,19,94,45,True
+0.5,250,28,72,40,140,69,True
+0.25,125,32,100,63,195,103,True
+0.1,50,37,126,91,254,143,True
